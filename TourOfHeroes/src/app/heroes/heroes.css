@@ -1,0 +1,33 @@
+li {
+    list-style-type: none;
+    padding: 0;
+}
+
+*{
+    margin-left: 20px;
+}
+
+button {
+    display: inline-block;
+    margin: 0.5rem 0;
+    size: 5rem;
+    font-size: medium;
+    font-style: italic;
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+    background-color: slategray;
+    color: white
+}
+
+button:hover {
+    background-color: darkslategray;
+    color: white;
+    font-weight: bold;
+    font-style: normal;
+}
+
+button.selected {
+    background-color: lightseagreen;
+    color: black;
+}
